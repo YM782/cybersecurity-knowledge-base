@@ -64,8 +64,11 @@ nav:
   - PeiQi 漏洞学习:
       - 学习平台入口: pei-qi/index.md
       - 漏洞分类索引: pei-qi/vulnerabilities.md
+      - 漏洞文章标题索引: pei-qi/article-index-vulnerabilities.md
       - 红蓝对抗: pei-qi/redteam.md
+      - 红蓝文章标题索引: pei-qi/article-index-redteam.md
       - CTF: pei-qi/ctf.md
+      - CTF文章标题索引: pei-qi/article-index-ctf.md
       - 学习方法: pei-qi/study-method.md
       - 案例研究模板: pei-qi/case-template.md
       - 我的收藏与进度: pei-qi/bookmarks.md
