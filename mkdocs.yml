@@ -1,0 +1,79 @@
+site_name: 个人网络安全综合知识库
+site_description: 从计算机基础到安全研究与防御实践的系统化网络安全知识库
+site_url: https://ym782.github.io/cybersecurity-knowledge-base/
+site_author: YM782
+repo_name: YM782/cybersecurity-knowledge-base
+repo_url: https://github.com/YM782/cybersecurity-knowledge-base
+edit_uri: edit/main/docs/
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/weather-night
+        name: 切换深色模式
+    - scheme: slate
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: 切换浅色模式
+  font:
+    text: Noto Sans SC
+    code: JetBrains Mono
+plugins:
+  - search:
+      lang: [zh, en]
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+extra_css:
+  - stylesheets/extra.css
+nav:
+  - 首页: index.md
+  - 入门导航:
+      - 学习路线: start-here/roadmap.md
+      - 实验安全: start-here/lab-safety.md
+  - 基础原理: foundations/computing.md
+  - 网络协议: networking/index.md
+  - 操作系统: systems/linux-windows.md
+  - 编程与软件安全: programming/index.md
+  - Web 与应用安全: web-security/index.md
+  - 漏洞研究: offensive/index.md
+  - 防御与事件响应: defense/index.md
+  - 云安全: cloud/index.md
+  - AI 安全: ai-security/index.md
+  - 工业安全: ot-security/index.md
+  - 密码学与身份: crypto-identity/index.md
+  - 实验室: labs/index.md
+  - 资源索引:
+      - PeiQi 文库: resources/pei-qi.md
+      - 国际标准: resources/standards.md
+  - 职业发展: career/index.md
