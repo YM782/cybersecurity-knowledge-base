@@ -1,5 +1,5 @@
-site_name: 个人网络安全综合知识库
-site_description: 从计算机基础到安全研究与防御实践的系统化网络安全知识库
+site_name: PeiQi 漏洞学习增强平台
+site_description: 基于 PeiQi 文库公开分类的漏洞学习入口，附带原创案例研究、浏览器收藏和学习进度
 site_url: https://ym782.github.io/cybersecurity-knowledge-base/
 site_author: YM782
 repo_name: YM782/cybersecurity-knowledge-base
@@ -56,26 +56,34 @@ markdown_extensions:
       custom_checkbox: true
 extra_css:
   - stylesheets/extra.css
-copyright: Copyright © YM782 — third-party content remains subject to its original terms.
-
+extra_javascript:
+  - javascripts/pei-qi.js
+copyright: PeiQi 文库内容版权归原作者所有；本扩展平台原创内容归 YM782，第三方内容以其原始条款为准。
 nav:
   - 首页: index.md
-  - 入门导航:
-      - 学习路线: start-here/roadmap.md
+  - PeiQi 漏洞学习:
+      - 学习平台入口: pei-qi/index.md
+      - 漏洞分类索引: pei-qi/vulnerabilities.md
+      - 红蓝对抗: pei-qi/redteam.md
+      - CTF: pei-qi/ctf.md
+      - 学习方法: pei-qi/study-method.md
+      - 案例研究模板: pei-qi/case-template.md
+      - 我的收藏与进度: pei-qi/bookmarks.md
+      - 原项目说明: resources/pei-qi.md
+  - 原创知识库:
+      - 入门路线: start-here/roadmap.md
       - 实验安全: start-here/lab-safety.md
-  - 基础原理: foundations/computing.md
-  - 网络协议: networking/index.md
-  - 操作系统: systems/linux-windows.md
-  - 编程与软件安全: programming/index.md
-  - Web 与应用安全: web-security/index.md
-  - 漏洞研究: offensive/index.md
-  - 防御与事件响应: defense/index.md
-  - 云安全: cloud/index.md
-  - AI 安全: ai-security/index.md
-  - 工业安全: ot-security/index.md
-  - 密码学与身份: crypto-identity/index.md
-  - 实验室: labs/index.md
-  - 资源索引:
-      - PeiQi 文库: resources/pei-qi.md
-      - 国际标准: resources/standards.md
-  - 职业发展: career/index.md
+      - 计算机基础: foundations/computing.md
+      - 网络协议: networking/index.md
+      - Linux 与 Windows: systems/linux-windows.md
+      - 编程与软件安全: programming/index.md
+      - Web 与 API 安全: web-security/index.md
+      - 漏洞研究方法: offensive/index.md
+      - 防御与事件响应: defense/index.md
+      - 云安全: cloud/index.md
+      - AI 安全: ai-security/index.md
+      - 工业安全: ot-security/index.md
+      - 密码学与身份: crypto-identity/index.md
+      - 实验室记录: labs/index.md
+      - 国际标准资源: resources/standards.md
+      - 职业发展: career/index.md
