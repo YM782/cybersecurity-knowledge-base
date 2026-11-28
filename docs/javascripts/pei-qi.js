@@ -31,7 +31,7 @@
   }
 
   function setupBookmarks() {
-    document.querySelectorAll("a.pq-bookmark-link").forEach(function (anchor) {
+    document.querySelectorAll("a.pq-bookmark-link, a[href^=\"https://peiqi.wgpsec.org/\"]").forEach(function (anchor) {
       const href = anchor.href;
       const title = anchor.dataset.title || anchor.textContent.trim();
       if (!href || !/^https?:$/.test(new URL(href).protocol)) return;
