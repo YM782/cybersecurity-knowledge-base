@@ -56,6 +56,8 @@ markdown_extensions:
       custom_checkbox: true
 extra_css:
   - stylesheets/extra.css
+copyright: Copyright © YM782 — third-party content remains subject to its original terms.
+
 nav:
   - 首页: index.md
   - 入门导航:
