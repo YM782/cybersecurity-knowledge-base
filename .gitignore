@@ -1,0 +1,8 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.site/
+site/
+.DS_Store
+Thumbs.db
