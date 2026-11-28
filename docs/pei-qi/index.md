@@ -21,6 +21,8 @@
 
     [浏览九类漏洞索引](vulnerabilities.md)
 
+    [搜索 599 条漏洞文章标题](article-index-vulnerabilities.md)
+
 -   **红蓝对抗**
 
     ---
@@ -29,6 +31,8 @@
 
     [浏览红蓝对抗分类](redteam.md)
 
+    [搜索红蓝对抗文章标题](article-index-redteam.md)
+
 -   **CTF**
 
     ---
@@ -36,6 +40,8 @@
     Misc、Web、Pwn、Crypto、Reverse 和 Blockchain 六个学习方向。
 
     [浏览 CTF 分类](ctf.md)
+
+    [搜索 CTF 文章标题](article-index-ctf.md)
 
 -   **收藏与学习进度**
 
